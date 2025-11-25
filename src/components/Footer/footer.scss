@@ -1,0 +1,123 @@
+footer {
+    width: 100vw;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 3em;
+    box-shadow: 0px -4px 2px #24242433;
+    margin-right: 1em;
+
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        width: 20%;
+        height: 80%;
+
+        h4 {
+            width: 100%;
+            text-align: left;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        ul {
+            display: flex;
+            align-items: start;
+            justify-content: space-around;
+            flex-direction: column;
+            list-style: none;
+            width: 100%;
+            height: 75%;
+            li {
+                height: 25%;
+                a {
+                    text-decoration: none;
+                    font-size: 1.2rem;
+                    font-weight: 300;
+                    color: #2D2D2D;
+                }
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+
+    .pagamento {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        width: 25%;
+        height: 80%;
+
+        h4 {
+            width: 100%;
+            text-align: left;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        figure {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 80%;
+            span {
+                width: 30%;
+                height: 35%;
+                img {
+                width: 80%;
+                height: 80%;
+                }
+            }
+        }
+    }
+
+    .redes {
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        flex-direction: column;
+        width: 30%;
+        height: 80%;
+        margin-right: 1rem;
+
+        h4 {
+            width: 100%;
+            text-align: left;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        ul {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            list-style: none;
+            width: 60%;
+            height: 75%;
+            li {
+                width: 25%;
+                height: 25%;
+                a {
+                    text-decoration: none;
+                    font-size: 1.2rem;
+                    font-weight: 300;
+                    color: #2D2D2D;    
+                }
+
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+}
