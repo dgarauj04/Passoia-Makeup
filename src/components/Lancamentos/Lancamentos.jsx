@@ -14,7 +14,7 @@ export default function Lancamentos() {
 
   return (
     <section className="lancamentos" id="launch">
-      <h2>APROVEITE OS LANÇAMENTOS E TESTE OS PRODUTOS</h2>
+      <h2>APROVEITE OS LANÇAMENTOS</h2>
 
       <div className="lancamentos__content">
         <div className="batons-area">

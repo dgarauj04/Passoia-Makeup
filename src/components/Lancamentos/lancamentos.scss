@@ -10,6 +10,7 @@
     height: auto;
 
     h2 {
+        text-align: center;
         font-size: 2.5rem;
         height: 15vh;
     }
@@ -64,7 +65,7 @@
         width: 40%;
         height: 65vh;
         padding: 1.3rem;
-        box-shadow: 0px 4px 4px 2px #00000064;
+        box-shadow: 0px 4px 4px 2px #00000056;
 
         .stars {
             width: 30%;
@@ -99,7 +100,7 @@
 
             .btn-color {
                 width: 20%;
-                height: 70%;
+                height: 65%;
                 border: none;
                 border-radius: 50%;
                 cursor: pointer;
@@ -155,4 +156,106 @@
         }
     }
   }
+}
+
+@media (max-width: 768px) {
+    .lancamentos {
+
+        h2 {
+            height: 5vh;
+            margin-bottom: 1.2rem;
+        }
+
+        &__content {
+            flex-direction: column;
+
+            .batons-area {
+                flex-direction: row;
+                width: 85%;
+                height: 15%;
+                gap: 1.5rem;
+                order: 2;
+            }
+
+            .modelo {
+                width: 100%;
+                height: 40%;
+                margin-bottom: 2rem;
+            }
+
+            .card-lancamento {
+                order: 1;
+                align-items: center;
+                width: 100%;
+                height: 40%;
+                margin-bottom: 2rem;
+
+                .btn-colors {
+                    .btn-color {
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media (max-width: 568px) {
+    .lancamentos {
+        padding: 2rem 0.5rem;
+        h2 {
+            font-size: 1.25rem;
+            margin-bottom: 0;
+        }
+
+        &__content {
+            padding: 0;
+
+            .batons-area {
+                display: none;
+            }
+
+            .modelo {
+                height: 40%;
+
+            }
+
+            .card-lancamento {
+                width: 95%;
+                height: 60%;
+                padding: 0.5rem;
+                margin-bottom: 0;
+                margin-left: 1rem;
+
+                h3 {
+                    text-align: center;
+                    font-size: 1rem;
+                    font-weight: 600;
+                }
+
+                .btn-colors {
+                    width: 60%;
+                    height: 10vh;
+                    .btn-color {
+                        height: 50%;
+                        border: 2px solid #D8D8D8;
+                    }
+                }
+
+                .descricao {
+                    align-items: center;
+                    h3 {
+                        text-align: center;
+                        font-weight: 400;
+                        font-size: 0.95rem;
+                    }
+
+                    p {
+                        font-size: 0.85rem;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
 }

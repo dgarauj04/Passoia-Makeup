@@ -1,16 +1,42 @@
-# React + Vite
+# Passoia 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma implementação da interface de usuário (frontend) para um site de e-commerce da Passoai, desenvolvido com tecnologias web modernas durante o curso da VaiNaWeb.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O projeto foi construído utilizando as seguintes tecnologias:
 
-## React Compiler
+- **React:** Biblioteca para construção de interfaces de usuário.
+- **Vite:** Ferramenta de build e desenvolvimento rápido para projetos web.
+- **Sass:** Pré-processador CSS para estilos mais organizados e reutilizáveis.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📁 Estrutura do Projeto
 
-## Expanding the ESLint configuration
+O código-fonte está organizado na pasta `src/` e segue uma arquitetura baseada em componentes. Os principais componentes da aplicação são:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/components/Header`: Cabeçalho da aplicação.
+- `src/components/Banner`: Banners principal e secundário.
+- `src/components/Looks`: Seção de "inspire-se no look".
+- `src/components/Lancamentos`: Seção para exibição de lançamentos.
+- `src/components/Footer`: Rodapé da aplicação.
+
+O arquivo `src/App.jsx` é responsável por orquestrar a montagem desses componentes na página principal.
+
+## ⚙️ Como Executar o Projeto
+
+Para executar este projeto em sua máquina local, siga os passos abaixo:
+
+1.  **Instale as dependências:**
+    Abra o terminal na pasta raiz do projeto e execute o comando:
+    ```bash
+    npm install
+    ```
+
+2.  **Inicie o servidor de desenvolvimento:**
+    Após a instalação das dependências, execute o seguinte comando para iniciar o servidor Vite:
+    ```bash
+    npm run dev
+    ```
+
+3.  **Acesse a aplicação:**
+    Abra seu navegador e acesse [http://localhost:5173](http://localhost:5173) (ou a porta indicada no seu terminal).
